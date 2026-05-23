@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>work · Sign In & Register</title>
+<meta name="description" content="Responsive Login & Registration UI built with HTML, CSS, JavaScript and Bootstrap 5." />
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top app-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <span class="brand-mark"><i class="bi bi-hexagon-fill"></i></span>
+      <span class="brand-text">work<span>space</span></span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-3"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#auth">Account</a></li>
+        <li class="nav-item">
+          <button class="btn btn-brand btn-sm px-3" data-bs-toggle="tab" data-bs-target="#pane-register" onclick="document.querySelector('#auth').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="eyebrow">TASK 2 · Interactive UI</span>
+        <h1 class="display-4 fw-bold lh-sm mt-3">
+          Sign in to your <span class="accent">website</span> workspace.
+        </h1>
+        <p class="lead text-muted mt-3">
+          A responsive, mobile-first login & registration experience with smooth animations,
+          live validation and a delightful palette.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#auth" class="btn btn-brand btn-lg px-4">Create account</a>
+          <a href="#features" class="btn btn-outline-dark btn-lg px-4">Learn more</a>
+        </div>
+        <div class="hero-stats mt-5">
+          <div><strong>100%</strong><span>Responsive</span></div>
+          <div><strong>A11y</strong><span>Friendly</span></div>
+          <div><strong>0ms</strong><span>Reload Forms</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="hero-card">
+          <div class="hc-dots"><span></span><span></span><span></span></div>
+          <div class="hc-avatar"><i class="bi bi-person-fill"></i></div>
+          <div class="hc-bar"></div>
+          <div class="hc-grid">
+            <div class="hc-input">●●●●●</div>
+            <div class="hc-input">●●●●</div>
+            <div class="hc-tile"></div>
+            <div class="hc-tile"></div>
+          </div>
+          <button class="hc-go"><i class="bi bi-box-arrow-in-right"></i></button>
+          <div class="hc-blob"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURES -->
+<section id="features" class="features py-5">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="eyebrow">What's inside</span>
+      <h2 class="serif mt-2">Built for every screen</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="feature-card">
+          <i class="bi bi-phone"></i>
+          <h5>Mobile-first</h5>
+          <p>Bootstrap 5 grid + custom breakpoints keep things crisp from 320px to 4K.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="feature-card">
+          <i class="bi bi-shield-check"></i>
+          <h5>Smart Validation</h5>
+          <p>Live form checks, password strength meter and match confirmation.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="feature-card">
+          <i class="bi bi-magic"></i>
+          <h5>Micro-animations</h5>
+          <p>Smooth scroll, hover lifts, fade-in reveals and a flipping auth card.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTH -->
+<section id="auth" class="auth-section py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-xl-9">
+        <div class="auth-card reveal">
+          <ul class="nav nav-pills auth-tabs" role="tablist">
+            <li class="nav-item flex-fill" role="presentation">
+              <button class="nav-link w-100 active" data-bs-toggle="pill" data-bs-target="#pane-login" type="button">Sign In</button>
+            </li>
+            <li class="nav-item flex-fill" role="presentation">
+              <button class="nav-link w-100" data-bs-toggle="pill" data-bs-target="#pane-register" type="button">Register</button>
+            </li>
+          </ul>
+
+          <div class="tab-content p-4 p-md-5">
+
+            <!-- LOGIN -->
+            <div class="tab-pane fade show active" id="pane-login">
+              <h3 class="serif mb-1">Welcome back</h3>
+              <p class="text-muted mb-4">Sign in to continue to your dashboard.</p>
+
+              <form id="loginForm" class="needs-validation" novalidate>
+                <div class="form-floating mb-3">
+                  <input type="email" class="form-control" id="loginEmail" name="identifier" placeholder="name@example.com" required>
+                  <label for="loginEmail"><i class="bi bi-envelope me-2"></i>Email address</label>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+
+                <div class="form-floating mb-3 password-field">
+                  <input type="password" class="form-control" id="loginPassword" name="password" placeholder="Password" required minlength="6">
+                  <label for="loginPassword"><i class="bi bi-lock me-2"></i>Password</label>
+                  <button type="button" class="pw-toggle" data-target="loginPassword"><i class="bi bi-eye"></i></button>
+                  <div class="invalid-feedback">Min 6 characters.</div>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="remember">
+                    <label class="form-check-label" for="remember">Remember me</label>
+                  </div>
+                  <a href="#" class="link-muted">Forgot password?</a>
+                </div>
+
+                <button class="btn btn-brand w-100 btn-lg" type="submit">
+                  <span>Sign In</span> <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+
+                <div class="divider"><span>or continue with</span></div>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-outline-secondary flex-fill"><i class="bi bi-google"></i></button>
+                  <button type="button" class="btn btn-outline-secondary flex-fill"><i class="bi bi-github"></i></button>
+                  <button type="button" class="btn btn-outline-secondary flex-fill"><i class="bi bi-apple"></i></button>
+                </div>
+              </form>
+            </div>
+
+            <!-- REGISTER -->
+            <div class="tab-pane fade" id="pane-register">
+              <h3 class="serif mb-1">Create your account</h3>
+              <p class="text-muted mb-4">It only takes a minute.</p>
+
+              <form id="registerForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="text" class="form-control" id="regName" name="fullName" placeholder="Full name" required minlength="2">
+                      <label for="regName"><i class="bi bi-person me-2"></i>Full name</label>
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="text" class="form-control" id="regUsername" name="username" placeholder="Username" required minlength="3">
+                      <label for="regUsername"><i class="bi bi-at me-2"></i>Username</label>
+                      <div class="invalid-feedback ajax-feedback">Min 3 characters.</div>
+                      <small class="form-text ajax-status"></small>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-floating">
+                      <input type="email" class="form-control" id="regEmail" name="email" placeholder="Email" required>
+                      <label for="regEmail"><i class="bi bi-envelope me-2"></i>Email</label>
+                      <div class="invalid-feedback ajax-feedback">Please enter a valid email.</div>
+                      <small class="form-text ajax-status-email"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-floating password-field">
+                      <input type="password" class="form-control" id="regPassword" name="password" placeholder="Password" required minlength="8">
+                      <label for="regPassword"><i class="bi bi-lock me-2"></i>Password</label>
+                      <button type="button" class="pw-toggle" data-target="regPassword"><i class="bi bi-eye"></i></button>
+                      <div class="invalid-feedback">Min 8 characters.</div>
+                    </div>
+                    <div class="strength mt-2"><div class="strength-bar"></div><span class="strength-label">Strength</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-floating password-field">
+                      <input type="password" class="form-control" id="regConfirm" name="confirm" placeholder="Confirm" required>
+                      <label for="regConfirm"><i class="bi bi-shield-lock me-2"></i>Confirm password</label>
+                      <button type="button" class="pw-toggle" data-target="regConfirm"><i class="bi bi-eye"></i></button>
+                      <div class="invalid-feedback">Passwords must match.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="terms" required>
+                      <label class="form-check-label" for="terms">I agree to the <a href="#" class="link-muted">Terms</a> & <a href="#" class="link-muted">Privacy Policy</a>.</label>
+                      <div class="invalid-feedback">You must accept to continue.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <button class="btn btn-brand w-100 btn-lg mt-4" type="submit">
+                  <span>Create Account</span> <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMsg">Success!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container d-md-flex justify-content-between align-items-center">
+    <p class="mb-2 mb-md-0">© <span id="yr"></span> ApexPlanet · Crafted with <i class="bi bi-heart-fill text-danger"></i></p>
+    <div class="d-flex gap-3">
+      <a href="#"><i class="bi bi-twitter-x"></i></a>
+      <a href="#"><i class="bi bi-linkedin"></i></a>
+      <a href="#"><i class="bi bi-github"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
